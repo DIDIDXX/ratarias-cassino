@@ -1,0 +1,11 @@
+# Perfis do Chrome
+chrome_profile_*
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configurações locais
+config_cupom.json
+config_cupom_mac.json
