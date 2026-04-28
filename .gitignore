@@ -1,0 +1,12 @@
+# Ignore ambiente virtual
+venv_ixbrowser/
+
+# Ignore screenshots
+*.png
+
+# Ignore VS Code
+.vscode/
+
+# Ignore cache Python
+__pycache__/
+*.pyc
